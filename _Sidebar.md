@@ -4,4 +4,3 @@
 * **Development**
   * [[Roadmap]]
   * [[Releases]]
-    * [[Version 0.1]]
